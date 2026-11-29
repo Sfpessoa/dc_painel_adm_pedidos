@@ -1,0 +1,137 @@
+@charset "UTF-8";
+
+#img_car {
+    /* criando uma borda com sombra */
+    
+    /* tamanho da borda de acordo com tamanho da img */
+    width: 350px;
+    height: auto;
+    margin: 20px;
+    border: 5px solid darkblue;
+    box-shadow: 5px 5px 5px black;
+}
+
+body {
+    background-color: lightgray
+}
+
+
+.titulo {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: left;
+    color: darkblue;
+    padding: 15px;
+}
+
+.tit_2 {
+     font-family: Arial, Helvetica, sans-serif;
+    text-align: left;
+    color: darkblue;
+    padding: 13px;
+}
+
+.pago {
+    color: darkgreen;
+}
+
+.pend {
+    color: darkred;
+}
+
+nav#menu {
+    /* para o menu ficar tipo flutuando */
+    display: block;
+}
+/* formatação do menu */
+nav#menu ul {
+    /* retirar as marcaçoes de bolinhas antes do nomes */
+    list-style: none;
+    /* deixa o texto todo maiusculo */
+    text-transform: uppercase;
+    /* para o menu passar por cima do documento */
+    position: absolute;
+    top: 50px;
+    left:auto;
+    
+}
+nav#menu li {
+    /* deixa os itens da lista um do lado do outro */
+    display: inline-block;
+    background-color: wheat;
+    padding: 8px;
+    margin: 8px ;
+    /* para fazer a transição de cor no tempo de 1seg */
+    transition: background-color 1s;
+}
+nav#menu li:hover {
+    /* tag hover quando passar o mouse por cima ele muda de cor */
+    background-color: #606060;
+}
+
+nav#menu a {
+    /* deixar o texto das caixas no menu preto */
+    color: black;
+    /* tirar o sublinhad da caixa do menu */
+    text-decoration: none;
+}
+nav#menu a:hover {
+    /* a tag hover deixa o texto do menu na cor branco quando passa o mouse por cima */
+    color: white;
+    /* deixa o menu sublinado quando passa o mouse por cima */
+    text-decoration: underline;
+}
+
+.tab_ped {
+    width: 100%;
+    border-collapse: collapse;
+    /* juntas as linhas internas da tabela */
+}
+
+.tab_2 {
+    width: 50%;
+    border-collapse: collapse;
+    /* juntas as linhas internas da tabela */    
+}
+
+.tab_2  {
+    text-align: left;
+}
+ 
+.tab_ped tr:hover td,th {
+    /* marcar uma linha toda quando o curso estiver em cima */
+     background-color: gray;
+     cursor: pointer;
+}
+
+.tab_2 tr:hover td,th {
+    /* marcar uma linha toda quando o curso estiver em cima */
+     background-color: gray;
+     cursor: pointer;
+}
+
+.tab_ped
+.tab_2 th, td {
+    /* bordas de contorno */
+    border: 1px solid darkblue;
+    padding: 10px;
+    text-align: left;
+}
+
+.tab_ped th {
+    background-color: wheat;
+    color: black;
+}
+
+.tab_2 th {
+    background-color: wheat;
+    color: black;
+}
+
+.tab_ped tr:nth-child(even) {
+    /* marca linhas cores alternadas */
+    background-color: rgb(233, 233, 89);
+}
+
+
+
+

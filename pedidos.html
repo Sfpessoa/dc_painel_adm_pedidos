@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>E-Commerce Pedidos</title>
+      <link rel="stylesheet" href="style.css">
+      <!-- arquivo css -->
+      <link rel="shortcut icon" href="study_20.ico" type="image/x-icon">
+      <!-- icone no nome  -->
+  </head>
+
+  <body>  
+    <header>
+      <!-- cabecalho -->
+       <nav id="menu">
+        <!-- criando um menu para navegação -->
+            <h1 class="titulo">Pedidos</h1>         
+           <ul>
+             <li><a href="index.html">Inicio</a></li>
+             <li><a href="clientes.html">Clientes</a></li>          
+             <li><a href="produtos.html">Produtos</a> </li>
+           </ul>  <hr>            
+       </nav>
+    </header>
+
+    <table class="tab_ped">
+           <h2 class="tit_2">Painel de Pedidos</h2>
+           <h3 class="tit_2">Gerencie os pedidos da sua loja.</h3>
+        
+           <thead>
+            <tr>
+                <!-- cabeçalho da tabela -->
+                <th>ID</th>
+                <th>Cliente</th>
+                <th>Valor</th>
+                <th>Forma de Pagamento</th>
+                <th>Status</th>
+            </tr>
+           </thead>
+           
+           <tbody>
+               <tr>
+                <!-- dados da tabela -->
+                <td>001</td>
+                <td>Ana L.</td>
+                <td>R$ 250,00</td>
+                <td>Cartão Crédito</td>
+                <td class="pago">Pago</td>
+               </tr>
+               <tr>
+                <td>002</td>
+                <td>Marcio A.</td>
+                <td>R$ 125,00</td>
+                <td>Pix</td>
+                <td class="pend">Pendente</td>
+               </tr>
+               <tr>
+                <td>003</td>
+                <td>Rebeca M. </td>
+                <td>R$ 98,00</td>
+                <td>Cartão Débito</td>
+                <td class="pago">Pago</td>
+               </tr>
+               <tr>
+                <td>004</td>
+                <td>Ronaldo L.</td>
+                <td>R$ 350,00</td>
+                <td>Pix</td>
+                <td class="pago">Pago</td>
+               </tr>
+               <tr>
+                <td>005</td>
+                <td>Bruno G.</td>
+                <td>R$ 80,00</td>
+                <td>Cartão Crédito</td>
+                <td class="pago">Pago</td>
+               </tr>
+           </tbody>
+                      
+           <tfoot>
+            <tr>
+                <!-- rodape da tabela -->
+                <th colspan="4">Total</th>
+                <td>R$ 903,00</td>
+            </tr>
+           </tfoot>
+    </table>
+    <hr>
+    <section>
+        <h3 class="tit_2">Fluxo de processamento</h3>
+        <ol>
+            <!-- sequencia do recebimento dos pedidos -->
+            <li>Receber pedido</li>
+            <li>Confirmar pagamento</li>
+            <li>Separar produtos</li>
+            <li>Enviar pedido</li>
+        </ol>
+    </section>
+    <hr>
+    <section >
+        <table class="tab_2">
+             <thead>
+                 <h3 class="tit_2">Detalhes do pedido #001</h3>                
+                    <tr>
+                        <th>Cliente</th>
+                        <th>Pagamento</th>
+                    </tr>
+            </thead>
+                    <tbody>
+                        <tr>
+                            <td>Ana L.</td>
+                            <td>Cartão Crédito</td>
+                        </tr>
+                    </tbody>
+        </table >
+        <br>            
+        <table class="tab_2" >
+             <thead class="th_2">
+                     <tr>
+                            <th>Entrega</th>
+                            <th>Valor</th>
+                     </tr>
+             </thead>
+                        
+             <tbody >
+                      <tr>
+                            <td>Transportadora</td>
+                            <td>R$ 250,00</td>
+                      </tr>
+             </tbody>
+        </table>         
+    </section>
+  <hr>
+  <footer id="sp">      
+        😎Spessoa  
+        <a href="https://www.linkedin.com/in/sfpessoas/" class="rede_sociais" target="_blank"><img src="icone_linkidin20.png" alt="icone linkedin"></a>
+        <a href="https://github.com/Sfpessoa"class="rede_sociais" target="_blank"> <img src="icone_github20.png" alt="icone github"> </a>
+    </footer>    
+</html>
